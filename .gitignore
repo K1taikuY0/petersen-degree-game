@@ -1,0 +1,6 @@
+/.lake/
+/__pycache__/
+/lake-manifest.json
+*.aux
+*.log
+*.out

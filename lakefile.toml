@@ -1,0 +1,6 @@
+name = "PetersenDegreeGame"
+version = "1.0.0"
+defaultTargets = ["PetersenDegreeGame"]
+
+[[lean_lib]]
+name = "PetersenDegreeGame"
